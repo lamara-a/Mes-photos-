@@ -1,6 +1,6 @@
 [app]
-title = Mes Photo 
-package.name = mesphoto
+title = Exploration Photo 
+package.name = exporationphoto
 package.domain = org.example
 
 source.dir = .
@@ -9,6 +9,8 @@ source.include_exts = py,png,jpg,kv,atlas
 version = 0.1
 
 requirements = python3,kivy==2.3.0,kivymd==1.2.0,pillow,sdl2_ttf==2.20.2,pyjnius
+
+presplash.filename = %(source.dir)s/app.png
 
 icon.filename = %(source.dir)s/icon.png
 
